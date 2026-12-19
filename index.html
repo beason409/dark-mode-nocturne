@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>网页深色模式 · 夜澈 | Dark Mode · Nocturne</title>
+  <style>
+    :root { --paper:#f7f9fb; --ink:#192a39; --muted:#435568; --line:#cbd7df; --accent:#00695d; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#101922; --ink:#edf6fa; --muted:#bacad5; --line:#354755; --accent:#76e2ca; }
+    }
+    body { background:var(--paper); color:var(--ink); font:1rem/1.7 system-ui,"Microsoft YaHei",sans-serif; margin:0 auto; max-width:40rem; padding:4vh clamp(1.25rem,6vw,3rem); overflow-wrap:anywhere; }
+    header,footer,nav { display:flex; align-items:center; flex-wrap:wrap; gap:.35rem 1.4rem; }
+    header,footer { font-size:.95rem; justify-content:space-between; padding:1rem 0; color:var(--muted); }
+    header::before { content:""; width:2rem; height:2rem; border-radius:50%; box-shadow:inset .6rem -.29rem var(--accent); }
+    section,footer { border-top:1px solid var(--line); }
+    section { padding:2rem 0; }
+    h1,h2 { font-size:clamp(1.65rem,5vw,2.1rem); margin:0; line-height:1.25; }
+    p { color:var(--muted); margin:.8rem 0; }
+    a { color:var(--accent); text-underline-offset:.25rem; font-weight:650; padding:.5rem 0; }
+    a:focus-visible { outline:3px solid currentColor; outline-offset:4px; }
+  </style>
+</head>
+<body>
+  <header><span lang="en">0.3.0 Preview</span></header>
+  <main>
+    <section>
+      <h1>网页深色模式 · 夜澈</h1>
+      <p>夜澈在本机调整网页配色，安装后可以离线使用。设置会写入浏览器同步区，启用浏览器同步后可能随账号传输。永久免费，闭源，仅限非商业使用。</p>
+      <nav aria-label="中文说明"><a href="privacy.html#zh">隐私声明</a><a href="license.html#zh">使用许可</a></nav>
+    </section>
+    <section lang="en">
+      <h2>Dark Mode · Nocturne</h2>
+      <p>Nocturne adjusts page colors locally and works offline. It writes preferences to browser sync storage. If you enable browser sync, your preferences may travel with your account. Free forever, closed source and for non-commercial use only.</p>
+      <nav aria-label="English documents"><a href="privacy.html#en">Privacy policy</a><a href="license.html#en">License</a></nav>
+    </section>
+  </main>
+  <footer><span>© 2026 beason409</span><a href="https://github.com/beason409" target="_blank" rel="noopener noreferrer">支持 / Support · GitHub ↗</a></footer>
+</body>
+</html>
