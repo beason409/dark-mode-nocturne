@@ -49,11 +49,12 @@
   <main>
     <article id="zh" aria-labelledby="zh-title">
       <h1 id="zh-title">网页深色模式 · 夜澈 隐私声明</h1>
-      <span class="edition">0.3.0 预览版 · 发布者 beason409 · 免费闭源，仅限非商业使用</span>
-      <p class="summary">夜澈在本机调整网页颜色，无需注册或联网验证。扩展不向发布者上传网页内容、访问记录或使用统计。<strong>保存的设置会自动写入浏览器同步存储区。</strong>如果你启用了浏览器同步，网站域名、自定义样式、手填坐标和部分删除记录可能随账号传到其他设备。</p>
+      <span class="edition">发布者 beason409 · 免费闭源，仅限非商业使用<br>本声明自夜澈 0.3.2 首次公开发布之日起适用于该版本。</span>
+      <p class="summary">夜澈在本机调整网页颜色，无需注册或联网验证。扩展不向发布者上传网页内容、访问记录或使用统计。<strong>只有你在本机同意发送后，夜澈才会把本机偏好写入浏览器同步区。</strong>默认可接收浏览器已同步的夜澈设置。发送范围包括已保存的网站域名、自定义样式、手填坐标和部分删除记录。</p>
 
       <h2>网页访问和显示</h2>
       <p>夜澈在获准访问的网页和内嵌框架加载时运行。它在本机读取页面结构、样式、颜色和媒体类型，识别已有的深色主题。它会响应内容更新、滚动、焦点变化和系统配色，调整显示。网站可能察觉样式和元素标记的变化。</p>
+      <p>为了保留登录二维码的原色，夜澈会在本机检查元素标签、替代文字、尺寸和图片或框架地址中的二维码特征。它不解析二维码内容，不调用摄像头，也不记录登录内容。调节评论输入框颜色时，不读取你的草稿。</p>
       <p>匹配规则时，夜澈可在本机使用当前网址，包括域名、路径、查询参数和片段。打开弹窗、使用网站快捷键或右键菜单时，它会识别当前标签页。打开网站设置或导出样式时，扩展会使用标签页编号。夜澈不建立访问历史，也不把网页正文、表单值、对话或媒体存入偏好。</p>
       <p>可在 Edge 的扩展管理页限制网站访问。关闭调色后，已获准的内容脚本仍可运行，以便判断规则和响应开关。要阻止访问，请收回相应权限或停用扩展。</p>
 
@@ -61,10 +62,11 @@
       <ul>
         <li><strong>显示设置。</strong>本机保存语言、外观、主题名称和编号、时段、网站开关、规则和自定义 CSS。整站开关可合并已知子域。规则可能含私人域名或路径。请勿填入密码、令牌或敏感网址。</li>
         <li><strong>日出日落。</strong>扩展用你填写的经纬度在本机计算，无需定位权限。坐标以输入的精度保存并可能同步，建议只填写附近城市的大致坐标。切换模式不会清除坐标。</li>
-        <li><strong>同步范围。</strong>扩展自动把偏好变更及相应版本、删除标记写入可用的 <code>chrome.storage.sync</code>，包括升级时沿用的旧偏好和导入后保存的设置。本预览版没有单独的同步开关。Microsoft Edge 允许同步时，Microsoft 可按浏览器和账号设置在设备间传输这些数据。</li>
-        <li><strong>仅在本机。</strong>升级恢复快照、同步状态、错误类别和定时检查时间不纳入同步。恢复快照并保存后，恢复的偏好遵循上述同步规则。</li>
+        <li><strong>选择发送。</strong>发送本机设置默认关闭。在「主题与设置」的「数据管理」中同意发送后，夜澈会把已保存的偏好和后续更改写入可用的 <code>chrome.storage.sync</code>，供其他设备恢复设置。内容还包括升级时沿用或导入后保存的偏好、变更版本以及删除标记。每台设备的每个浏览器配置都需单独选择。</li>
+        <li><strong>停止发送。</strong>可随时在「数据管理」中关闭发送。夜澈会保留本机更改，仍可接收浏览器同步区已有或其他设备传来的设置。关闭发送不会清空同步区。要控制账号在设备之间的传输，请在 Microsoft Edge 的个人资料设置中管理浏览器同步。</li>
+        <li><strong>仅在本机。</strong>是否同意发送、升级恢复快照、同步状态、错误类别和定时检查时间不纳入同步。恢复快照并保存后，恢复的偏好遵循上述同步规则。</li>
       </ul>
-      <p>未登录、离线或关闭同步时可正常调色。浏览器随后启用或恢复同步，之前保存的数据仍可能传输。你可在 Edge 的个人资料设置中管理同步，传输和保留规则由浏览器服务决定。扩展不另行加密偏好，不运营同步服务器，不加载远程脚本或统计工具，也不出售数据或用于广告、画像。</p>
+      <p>未登录、离线或关闭同步时可正常调色。Microsoft Edge 允许同步时，Microsoft 可按浏览器和账号设置在设备间传输已写入同步区的记录。浏览器随后启用或恢复同步，之前写入的记录仍可能传输。传输和保留规则由浏览器服务决定。扩展不另行加密偏好，不运营同步服务器，不加载远程脚本或统计工具，也不出售数据或用于广告、画像。</p>
 
       <h2>本地文件、隐私窗口和导出</h2>
       <p>本地文件和 InPrivate 浏览需要浏览器支持及单独授权。打开本地文档时，夜澈可在本机匹配文件网址。所有本地文件共用 <code>file://</code> 开关，开关不会保存文件名。PDF 调色使用显示滤镜，不修改源文件。在隐私窗口保存的偏好可能与普通窗口共用、保留并同步。</p>
@@ -72,21 +74,23 @@
 
       <h2>查看、更改和删除</h2>
       <p>在“主题与设置”查看或导出偏好。可分别删除网站开关、专属外观、样式和匹配规则，或在“数据管理”重置，然后保存。要移除当前坐标，在“自动切换”选择“日落至日出”，将两项设为 0，再选择所需模式并保存。</p>
-      <p>偏好会保留到更改或移除。为避免旧设备恢复已删除的设置，本机和同步区的删除标记可能保留域名、主题编号和变更版本，当前无定期清除机制。重置不会清除这些记录、升级快照或导出文件。关闭同步也不会抹除已传输的副本。</p>
+      <p>偏好会保留到更改或移除。为避免旧设备恢复已删除的设置，本机和同步区的删除标记可能保留域名、主题编号和变更版本，当前无定期清除机制。重置不会清除这些记录、升级快照或导出文件。关闭发送期间，夜澈不会将本机删除操作同步给其他设备。关闭同步也不会抹除已传输的副本。</p>
       <p>卸载扩展可移除当前配置的扩展本地数据。要管理已同步的副本，请使用浏览器及账号的数据管理选项，并核对其他设备。发布者无法访问你的浏览器账号或代为删除其中的数据。</p>
 
       <h2>联系发布者</h2>
-      <p>有隐私问题或数据请求时，可自愿打开 <a href="https://github.com/beason409" target="_blank" rel="noopener noreferrer">beason409 的 GitHub 主页</a> 查看联系渠道。打开后将访问 GitHub，适用其隐私政策。请勿公开私人链接、账号、设置备份或含敏感内容的截图。</p>
+      <p>扩展内的隐私声明和许可可离线阅读。访问网页版说明或支持主页时，GitHub 可按其隐私政策处理请求中的网络地址和浏览器信息。</p>
+      <p>有隐私问题或数据请求时，可打开 <a href="https://github.com/beason409" target="_blank" rel="noopener noreferrer">beason409 的 GitHub 主页</a> 查看联系渠道。请勿公开私人链接、账号、设置备份或含敏感内容的截图。</p>
       <a class="return" href="#top">返回顶部 ↑</a>
     </article>
 
     <article id="en" lang="en" aria-labelledby="en-title">
       <h1 id="en-title">Dark Mode · Nocturne Privacy Policy</h1>
-      <span class="edition">0.3.0 Preview · Published by beason409 · Free, closed-source, for non-commercial use only</span>
-      <p class="summary">Nocturne adjusts page colors on your device without registration or online activation. The extension sends no page content, browsing history or usage statistics to the publisher. <strong>It writes saved preferences to browser sync storage automatically.</strong> If you enable browser sync, saved domains, custom styles, manual coordinates and some deletion records may travel to your other devices.</p>
+      <span class="edition">Published by beason409 · Free, closed source, for non-commercial use only<br>This policy applies to Nocturne 0.3.2 from the date of its first public release.</span>
+      <p class="summary">Nocturne adjusts page colors on your device without registration or online activation. The extension sends no page content, browsing history or usage statistics to the publisher. <strong>Nocturne writes local preferences to browser sync storage only if you opt in on this device.</strong> It can receive previously synced Nocturne settings by default. Data you allow it to send includes saved domains, custom styles, coordinates you enter and some deletion records.</p>
 
       <h2>Page access and appearance</h2>
       <p>Nocturne runs as permitted pages and embedded frames load. It uses page structure, styles, colors and media types locally to recognize existing dark themes. It responds to content updates, scrolling, focus and system colors to adjust the display. Sites may detect changes to styles and element attributes.</p>
+      <p>To preserve the colors of sign-in QR codes, Nocturne checks element labels, alternative text, dimensions and patterns in image or frame addresses on your device. It does not decode QR codes, use the camera or record sign-in content. It does not read comment drafts when styling the editor.</p>
       <p>To match rules, Nocturne may use the current address locally, including the host, path, query and fragment. It identifies the active tab when you open the popup or use a site shortcut or context menu. Opening site settings or exporting styles uses the tab number. Nocturne does not build a browsing history or save page text, form values, conversations or media in preferences.</p>
       <p>You can restrict site access in Edge’s extension manager. When styling is off, permitted content scripts can still check rules and respond to controls. To prevent access, revoke permission or disable the extension.</p>
 
@@ -94,10 +98,11 @@
       <ul>
         <li><strong>Display settings.</strong> Local storage holds language, appearance, theme names and IDs, schedules, site switches, rules and custom CSS. A switch can cover related subdomains. Rules may contain private domains or paths. Keep passwords, tokens and sensitive links out of these fields.</li>
         <li><strong>Sunrise and sunset.</strong> Nocturne uses coordinates you enter to calculate daylight locally without device location permission. Coordinates are saved at the precision you provide and may sync. Consider using approximate coordinates for a nearby city. Changing modes does not clear them.</li>
-        <li><strong>What can sync.</strong> The extension automatically writes preference changes, revisions and deletion markers to <code>chrome.storage.sync</code> when available. This includes previous preferences carried over on upgrade and imports you save. This preview has no separate sync switch. When Microsoft Edge permits sync, Microsoft may transfer these records between devices according to browser and account settings.</li>
-        <li><strong>Local only.</strong> Upgrade snapshots, sync status, error categories and scheduled check times stay on the device. Preferences you restore from a snapshot and save follow the same sync rules as other preferences.</li>
+        <li><strong>Opt in to sending.</strong> Sending local preferences is off by default. If you opt in under Data in Nocturne settings, the extension writes saved preferences and future changes to <code>chrome.storage.sync</code> when available so other devices can restore them. This includes preferences carried over on upgrade or imported and saved, revisions and deletion markers. Choose separately for each browser profile on each device.</li>
+        <li><strong>Stop sending.</strong> Turn off sending at any time under Data. Nocturne keeps your local changes and can still receive preferences already in browser sync storage or sent by your other devices. Turning off sending does not clear sync storage. Manage transfers between devices in your Microsoft Edge profile’s sync settings.</li>
+        <li><strong>Local only.</strong> Your choice about sending, upgrade snapshots, sync status, error categories and scheduled check times stay on the device. Preferences you restore from a snapshot and save follow the same sync rules as other preferences.</li>
       </ul>
-      <p>You can use Nocturne offline, signed out or with sync disabled. Previously saved data may transfer when browser sync starts or resumes. Manage sync in your Edge profile settings. The browser service governs transfer and retention. Nocturne adds no separate encryption for preferences, runs no sync server, loads no remote scripts or analytics and does not sell data or use it for ads or profiling.</p>
+      <p>You can use Nocturne offline, signed out or with sync disabled. When Microsoft Edge allows sync, Microsoft may transfer records in sync storage between devices according to your browser and account settings. Records already in sync storage may transfer when browser sync starts or resumes. The browser service governs transfer and retention. Nocturne adds no separate encryption for preferences, runs no sync server, loads no remote scripts or analytics and does not sell data or use it for ads or profiling.</p>
 
       <h2>Local files, private windows and exports</h2>
       <p>File access and InPrivate browsing require browser support and separate permission. Nocturne may match local file addresses on your device. All local documents share a <code>file://</code> switch that saves no filenames. PDF styling uses a display filter and leaves the source file intact. Settings saved in private windows may be shared with regular windows, persist and sync.</p>
@@ -105,11 +110,12 @@
 
       <h2>View, change and delete</h2>
       <p>Open settings to review or export preferences. Remove site switches, site appearance, styles and matching rules separately, or reset preferences under Data, then save. To remove current coordinates, select Sunset to sunrise under Automation, set both values to zero, choose your preferred mode and save.</p>
-      <p>Preferences remain until changed or removed. To prevent older devices from restoring deleted settings, local and synced deletion markers may retain domains, theme IDs and revisions. These markers have no scheduled expiry. A reset does not clear them, upgrade snapshots or exported files. Turning off sync does not erase copies already transferred.</p>
+      <p>Preferences remain until changed or removed. To prevent older devices from restoring deleted settings, local and synced deletion markers may retain domains, theme IDs and revisions. These markers have no scheduled expiry. A reset does not clear them, upgrade snapshots or exported files. Local deletions made while sending is off are not sent to your other devices while it remains off. Turning off sync does not erase copies already transferred.</p>
       <p>Uninstalling removes the extension’s local data from the current profile. Manage synced copies through browser and account controls and check other devices. The publisher cannot access your browser account or erase data in it for you.</p>
 
       <h2>Contact the publisher</h2>
-      <p>For privacy questions or data requests, visit <a href="https://github.com/beason409" target="_blank" rel="noopener noreferrer">beason409’s GitHub profile</a> for contact options. Opening this optional link takes you to GitHub, where its privacy policy applies. Keep private URLs, account details, backups and sensitive screenshots out of public posts.</p>
+      <p>You can read the bundled privacy policy and license offline. If you open the web edition of these pages or the support profile, GitHub may process your IP address and browser information under its privacy policy.</p>
+      <p>For privacy questions or data requests, visit <a href="https://github.com/beason409" target="_blank" rel="noopener noreferrer">beason409’s GitHub profile</a> for contact options. Keep private URLs, account details, backups and sensitive screenshots out of public posts.</p>
       <a class="return" href="#top">Back to top ↑</a>
     </article>
   </main>
