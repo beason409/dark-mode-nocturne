@@ -49,8 +49,8 @@
   <main>
     <article id="zh" aria-labelledby="zh-title">
       <h1 id="zh-title">网页深色模式 · 夜澈 隐私声明</h1>
-      <span class="edition">发布者 beason409 · 免费闭源，仅限非商业使用<br>本声明自夜澈 0.3.5 首次公开发布之日起适用于该版本。</span>
-      <p class="summary">夜澈在本机调整网页颜色，无需注册或联网验证。扩展不向发布者上传网页内容、访问记录或使用统计。<strong>只有你在本机同意发送后，夜澈才会把本机偏好写入浏览器同步区。</strong>默认可接收浏览器已同步的夜澈设置。发送范围包括已保存的网站域名、自定义样式、手填坐标和部分删除记录。</p>
+      <span class="edition">发布者 beason409 · 免费闭源，仅限非商业使用<br>本声明自夜澈 0.3.6 首次公开发布之日起适用于该版本。</span>
+      <p class="summary">夜澈在本机调整网页颜色，无需注册或联网验证。<strong>设置只保存在本机当前浏览器配置中。夜澈不在设备之间发送或接收设置。</strong>扩展不向发布者或第三方上传网页内容、访问记录、设置或使用统计。</p>
 
       <h2>网页访问和显示</h2>
       <p>夜澈在获准访问的网页和内嵌框架加载时运行。它在本机读取页面结构、样式、颜色和媒体类型，识别已有的深色主题。它会响应内容更新、滚动、焦点变化和系统配色，调整显示。网站可能察觉样式和元素标记的变化。</p>
@@ -58,24 +58,22 @@
       <p>匹配规则时，夜澈可在本机使用当前网址，包括域名、路径、查询参数和片段。打开弹窗、使用网站快捷键或右键菜单时，它会识别当前标签页。打开网站设置或导出样式时，扩展会使用标签页编号。夜澈不建立访问历史，也不把网页正文、表单值、对话或媒体存入偏好。</p>
       <p>可在 Edge 的扩展管理页限制网站访问。关闭调色后，已获准的内容脚本仍可运行，以便判断规则和响应开关。要阻止访问，请收回相应权限或停用扩展。</p>
 
-      <h2>本机存储和浏览器同步</h2>
+      <h2>本机存储</h2>
       <ul>
         <li><strong>显示设置。</strong>本机保存语言、外观、主题名称和编号、时段、网站开关、规则和自定义 CSS。整站开关可合并已知子域。规则可能含私人域名或路径。请勿填入密码、令牌或敏感网址。</li>
-        <li><strong>日出日落。</strong>扩展用你填写的经纬度在本机计算，无需定位权限。坐标以输入的精度保存并可能同步，建议只填写附近城市的大致坐标。切换模式不会清除坐标。</li>
-        <li><strong>选择发送。</strong>发送本机设置默认关闭。在「主题与设置」的「数据管理」中同意发送后，夜澈会把已保存的偏好和后续更改写入可用的 <code>chrome.storage.sync</code>，供其他设备恢复设置。内容还包括升级时沿用或导入后保存的偏好、变更版本以及删除标记。每台设备的每个浏览器配置都需单独选择。</li>
-        <li><strong>停止发送。</strong>可随时在「数据管理」中关闭发送。夜澈会保留本机更改，仍可接收浏览器同步区已有或其他设备传来的设置。关闭发送不会清空同步区。要控制账号在设备之间的传输，请在 Microsoft Edge 的个人资料设置中管理浏览器同步。</li>
-        <li><strong>仅在本机。</strong>是否同意发送、升级恢复快照、同步状态、错误类别和定时检查时间不纳入同步。恢复快照并保存后，恢复的偏好遵循上述同步规则。</li>
+        <li><strong>日出日落。</strong>你可以手动填写经纬度，在本机计算日出日落。无需授予定位权限。坐标按输入精度保存在本机，建议只填写附近城市的大致坐标。切换模式不会清除坐标。</li>
+        <li><strong>定时与恢复。</strong>定时检查时间和已有的升级恢复快照保存在本机。快照可能包含过去保存的设置。夜澈使用浏览器的本地扩展存储，不另行加密偏好。</li>
       </ul>
-      <p>未登录、离线或关闭同步时可正常调色。Microsoft Edge 允许同步时，Microsoft 可按浏览器和账号设置在设备间传输已写入同步区的记录。浏览器随后启用或恢复同步，之前写入的记录仍可能传输。传输和保留规则由浏览器服务决定。扩展不另行加密偏好，不运营同步服务器，不加载远程脚本或统计工具，也不出售数据或用于广告、画像。</p>
+      <p><strong>旧版本。</strong>升级至 0.3.6 后保留本机现有设置。此版本不读取、写入或清除浏览器同步区。旧版本存入该区域的副本可能仍由 Microsoft Edge 按账号设置保留或传输，其他设备上的旧版本也可能继续使用它们。请通过浏览器和账号设置管理这些副本。</p>
 
       <h2>本地文件、隐私窗口和导出</h2>
-      <p>本地文件和 InPrivate 浏览需要浏览器支持及单独授权。打开本地文档时，夜澈可在本机匹配文件网址。所有本地文件共用 <code>file://</code> 开关，开关不会保存文件名。PDF 调色使用显示滤镜，不修改源文件。在隐私窗口保存的偏好可能与普通窗口共用、保留并同步。</p>
+      <p>本地文件和 InPrivate 浏览需要浏览器支持及单独授权。打开本地文档时，夜澈可在本机匹配文件网址。所有本地文件共用 <code>file://</code> 开关，开关不会保存文件名。PDF 调色使用显示滤镜，不修改源文件。在隐私窗口保存的偏好可能在本机保留并与同一配置的普通窗口共用。</p>
       <p>扩展只解析你选择导入的 JSON 备份，确认并保存后才替换偏好。导出的 JSON 包含当前设置草稿，可能含未保存的更改、域名、规则、坐标和样式。导出的 CSS 可能含网页结构选择器及你的自定义内容。文件未经加密，请妥善保管并自行删除。</p>
 
       <h2>查看、更改和删除</h2>
       <p>在“主题与设置”查看或导出偏好。可分别删除网站开关、专属外观、样式和匹配规则，或在“数据管理”重置，然后保存。要移除当前坐标，在“自动切换”选择“日落至日出”，将两项设为 0，再选择所需模式并保存。</p>
-      <p>偏好会保留到更改或移除。为避免旧设备恢复已删除的设置，本机和同步区的删除标记可能保留域名、主题编号和变更版本，当前无定期清除机制。重置不会清除这些记录、升级快照或导出文件。关闭发送期间，夜澈不会将本机删除操作同步给其他设备。关闭同步也不会抹除已传输的副本。</p>
-      <p>卸载扩展可移除当前配置的扩展本地数据。要管理已同步的副本，请使用浏览器及账号的数据管理选项，并核对其他设备。发布者无法访问你的浏览器账号或代为删除其中的数据。</p>
+      <p>偏好保留到更改或移除。重置偏好不会删除升级快照或已导出的文件。卸载扩展可移除当前浏览器配置中的扩展本地数据。请另行管理导出文件与旧版本留存的副本。</p>
+      <p>夜澈不加载远程脚本或统计工具，不出售数据，也不使用数据投放广告或建立用户画像。发布者无法访问你的浏览器账号或代为删除其中的数据。</p>
 
       <h2>联系发布者</h2>
       <p>扩展内的隐私声明和许可可离线阅读。访问网页版说明或支持主页时，GitHub 可按其隐私政策处理请求中的 IP 地址和浏览器信息。</p>
@@ -85,8 +83,8 @@
 
     <article id="en" lang="en" aria-labelledby="en-title">
       <h1 id="en-title">Dark Mode · Nocturne Privacy Policy</h1>
-      <span class="edition">Published by beason409 · Free, closed source, for non-commercial use only<br>This policy applies to Nocturne 0.3.5 from the date of its first public release.</span>
-      <p class="summary">Nocturne adjusts page colors on your device without registration or online activation. The extension sends no page content, browsing history or usage statistics to the publisher. <strong>Nocturne writes local preferences to browser sync storage only if you opt in on this device.</strong> It can receive previously synced Nocturne settings by default. Data you allow it to send includes saved domains, custom styles, coordinates you enter and some deletion records.</p>
+      <span class="edition">Published by beason409 · Free, closed source, for non-commercial use only<br>This policy applies to Nocturne 0.3.6 from the date of its first public release.</span>
+      <p class="summary">Nocturne adjusts page colors on your device without registration or online activation. <strong>Settings stay in the current browser profile on this device. Nocturne does not send or receive settings across devices.</strong> The extension does not upload page content, browsing history, settings or usage statistics to the publisher or third parties.</p>
 
       <h2>Page access and appearance</h2>
       <p>Nocturne runs as permitted pages and embedded frames load. It uses page structure, styles, colors and media types locally to recognize existing dark themes. It responds to content updates, scrolling, focus and system colors to adjust the display. Sites may detect changes to styles and element attributes.</p>
@@ -94,24 +92,22 @@
       <p>To match rules, Nocturne may use the current address locally, including the host, path, query and fragment. It identifies the active tab when you open the popup or use a site shortcut or context menu. Opening site settings or exporting styles uses the tab number. Nocturne does not build a browsing history or save page text, form values, conversations or media in preferences.</p>
       <p>You can restrict site access in Edge’s extension manager. When styling is off, permitted content scripts can still check rules and respond to controls. To prevent access, revoke permission or disable the extension.</p>
 
-      <h2>Local storage and browser sync</h2>
+      <h2>Local storage</h2>
       <ul>
         <li><strong>Display settings.</strong> Local storage holds language, appearance, theme names and IDs, schedules, site switches, rules and custom CSS. A switch can cover related subdomains. Rules may contain private domains or paths. Keep passwords, tokens and sensitive links out of these fields.</li>
-        <li><strong>Sunrise and sunset.</strong> Nocturne uses coordinates you enter to calculate daylight locally without device location permission. Coordinates are saved at the precision you provide and may sync. Consider using approximate coordinates for a nearby city. Changing modes does not clear them.</li>
-        <li><strong>Opt in to sending.</strong> Sending local preferences is off by default. If you opt in under Data in Nocturne settings, the extension writes saved preferences and future changes to <code>chrome.storage.sync</code> when available so other devices can restore them. This includes preferences carried over on upgrade or imported and saved, revisions and deletion markers. Choose separately for each browser profile on each device.</li>
-        <li><strong>Stop sending.</strong> Turn off sending at any time under Data. Nocturne keeps your local changes and can still receive preferences already in browser sync storage or sent by your other devices. Turning off sending does not clear sync storage. Manage transfers between devices in your Microsoft Edge profile’s sync settings.</li>
-        <li><strong>Local only.</strong> Your choice about sending, upgrade snapshots, sync status, error categories and scheduled check times stay on the device. Preferences you restore from a snapshot and save follow the same sync rules as other preferences.</li>
+        <li><strong>Sunrise and sunset.</strong> You can enter coordinates to calculate sunrise and sunset locally. No device location permission is needed. Coordinates are saved locally at the precision you enter. Consider using approximate coordinates for a nearby city. Changing modes does not clear them.</li>
+        <li><strong>Scheduling and recovery.</strong> Scheduled check times and any upgrade recovery snapshot stay on this device. A snapshot may contain earlier settings. Nocturne uses local extension storage and adds no separate encryption for preferences.</li>
       </ul>
-      <p>You can use Nocturne offline, signed out or with sync disabled. When Microsoft Edge allows sync, Microsoft may transfer records in sync storage between devices according to your browser and account settings. Records already in sync storage may transfer when browser sync starts or resumes. The browser service governs transfer and retention. Nocturne adds no separate encryption for preferences, runs no sync server, loads no remote scripts or analytics and does not sell data or use it for ads or profiling.</p>
+      <p><strong>Earlier versions.</strong> Upgrading to 0.3.6 preserves your current local settings. This version does not read, write or clear browser sync storage. Microsoft Edge may retain or transfer records stored there by earlier versions according to your account settings. Older versions on other devices may still use those records. Use your browser and account controls to manage these copies.</p>
 
       <h2>Local files, private windows and exports</h2>
-      <p>File access and InPrivate browsing require browser support and separate permission. Nocturne may match local file addresses on your device. All local documents share a <code>file://</code> switch that saves no filenames. PDF styling uses a display filter and leaves the source file intact. Settings saved in private windows may be shared with regular windows, persist and sync.</p>
+      <p>File access and InPrivate browsing require browser support and separate permission. Nocturne may match local file addresses on your device. All local documents share a <code>file://</code> switch that saves no filenames. PDF styling uses a display filter and leaves the source file intact. Settings saved in private windows may persist locally and be shared with regular windows in the same profile.</p>
       <p>Nocturne parses only the JSON backup you choose to import. Confirm and save to replace preferences. A JSON export includes the current draft, potentially including unsaved changes, domains, rules, coordinates and styles. CSS exports may include page structure selectors and your custom content. Exported files are unencrypted. Keep them private and delete them yourself.</p>
 
       <h2>View, change and delete</h2>
       <p>Open settings to review or export preferences. Remove site switches, site appearance, styles and matching rules separately, or reset preferences under Data, then save. To remove current coordinates, select Sunset to sunrise under Automation, set both values to zero, choose your preferred mode and save.</p>
-      <p>Preferences remain until changed or removed. To prevent older devices from restoring deleted settings, local and synced deletion markers may retain domains, theme IDs and revisions. These markers have no scheduled expiry. A reset does not clear them, upgrade snapshots or exported files. Local deletions made while sending is off are not sent to your other devices while it remains off. Turning off sync does not erase copies already transferred.</p>
-      <p>Uninstalling removes the extension’s local data from the current profile. Manage synced copies through browser and account controls and check other devices. The publisher cannot access your browser account or erase data in it for you.</p>
+      <p>Preferences remain until changed or removed. Resetting preferences does not remove upgrade snapshots or exported files. Uninstalling removes local extension data from this browser profile. Manage exported files and copies left by earlier versions separately.</p>
+      <p>Nocturne loads no remote scripts or analytics tools and does not sell data or use it for ads or profiling. The publisher cannot access your browser account or erase data from it on your behalf.</p>
 
       <h2>Contact the publisher</h2>
       <p>You can read the bundled privacy policy and license offline. If you open the web edition of these pages or the support profile, GitHub may process your IP address and browser information under its privacy policy.</p>
